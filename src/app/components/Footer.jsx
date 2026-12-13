@@ -89,10 +89,10 @@ export default function Footer() {
             <div className='space-y-2 text-sm'>
               <p>
                 <a
-                  href='mailto:cameron5237@gmail.com'
+                  href='mailto:contact@cameronrice.net'
                   className='text-zinc-900 font-medium hover:underline inline-flex items-center gap-1.5'
                 >
-                  cameron5237@gmail.com
+                  contact@cameronrice.net
                 </a>
               </p>
               <div className='pt-2'>

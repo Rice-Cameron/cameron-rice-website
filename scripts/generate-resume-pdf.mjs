@@ -184,9 +184,15 @@ export async function generateResumePdf() {
 
   fs.writeFileSync(tmpHtmlPath, htmlContent, 'utf-8');
 
+  const chromeBin =
+    process.platform === 'darwin' &&
+    fs.existsSync('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')
+      ? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+      : 'google-chrome-stable';
+
   try {
     // Render using Chrome headless (Skia/PDF engine matching user's original PDF format)
-    execFileSync('google-chrome-stable', [
+    execFileSync(chromeBin, [
       '--headless',
       '--disable-gpu',
       '--no-pdf-header-footer',

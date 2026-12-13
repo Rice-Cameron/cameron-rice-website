@@ -12,8 +12,7 @@ export function parseResumeText(rawText) {
       'Software engineer specializing in Windows desktop application development (.NET/C#), client/server systems, and relational databases. Experienced in building responsive web applications and scalable backend APIs.',
     contact: {
       location: 'Salem, OR',
-      phone: '503-277-9403',
-      email: 'cameron5237@gmail.com',
+      email: 'contact@cameronrice.net',
       github: 'https://github.com/Rice-Cameron',
       linkedin: 'https://www.linkedin.com/in/rice-cameron/',
       portfolio: 'https://www.cameronrice.net'

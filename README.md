@@ -27,4 +27,4 @@ I am a Software Engineer based in Salem, Oregon, and a Computer Science graduate
 - **Website**: [www.cameronrice.net](https://www.cameronrice.net)
 - **GitHub**: [github.com/Rice-Cameron](https://github.com/Rice-Cameron)
 - **LinkedIn**: [linkedin.com/in/rice-cameron](https://www.linkedin.com/in/rice-cameron)
-- **Email**: [cameron5237@gmail.com](mailto:cameron5237@gmail.com)
+- **Email**: [contact@cameronrice.net](mailto:contact@cameronrice.net)

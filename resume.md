@@ -1,5 +1,5 @@
 # Cameron Rice
-Salem, OR 97302 | Phone: 503-277-9403 | Email: [cameron5237@gmail.com](mailto:cameron5237@gmail.com)
+Salem, OR | Email: [contact@cameronrice.net](mailto:contact@cameronrice.net)
 Portfolio: [www.cameronrice.net](https://www.cameronrice.net) | GitHub: [github.com/Rice-Cameron](https://github.com/Rice-Cameron) | LinkedIn: [www.linkedin.com/in/rice-cameron](https://www.linkedin.com/in/rice-cameron)
 
 ---
